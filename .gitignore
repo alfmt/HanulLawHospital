@@ -1,0 +1,17 @@
+# dependencies
+node_modules/
+
+# next.js
+.next/
+out/
+
+# misc
+*.log
+.DS_Store
+
+# screenshots (dev only)
+check-*.png
+final-*.png
+logo-check*.png
+popup-check.png
+screenshot-*.png
